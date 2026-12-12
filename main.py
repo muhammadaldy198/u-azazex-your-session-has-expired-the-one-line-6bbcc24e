@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Session expired: your draft is back, but Send still hasn't happened."
+LINE = "Session expired. The draft came back; the address it was for didn't."
 
 
 def main():
